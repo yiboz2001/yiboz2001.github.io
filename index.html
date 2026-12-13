@@ -8,7 +8,7 @@
     <meta name="author" content="Yibo Zhang">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20261214">
     
   </head> 
 
@@ -57,6 +57,10 @@
               <td style="padding-left:20px;width:100%;vertical-align:middle">
                 <h2>News</h2>
                 <ul style="padding-left:20px; padding-top:10px; margin:0;">
+                  <li><b>Dec. 2026</b> &nbsp; <a href="https://yiboz2001.github.io/StyleMV/">StyleMV</a> was accepted at <strong>AAAI 2027</strong>.</li>
+                  <li style="margin-top:10px"><b>Dec. 2026</b> &nbsp; We released <a href="https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni">LynnReal-Omni 2.0</a> for 1080p video generation and world interaction.</li>
+                </ul>
+                <ul style="padding-left:20px; padding-top:10px; margin:0;">
                   <li><b>Jul. 2026</b> &nbsp; One paper is accepted by SIGGRAPH Asia 2026.</li>
                 </ul>
                 <ul style="padding-left:20px; padding-top:10px; margin:0;">
@@ -86,7 +90,55 @@
               </td> </tr>
         </tbody></table>
 
-          <table style="width:100%;border:0px;border-spacing:0px 5px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+        <table style="width:100%;border:0;border-spacing:0"><tbody><tr><td>
+          <section class="recent-pubs" aria-label="Recent publications">
+            <div class="pub-notes"><small>* Equal contribution &nbsp; † Corresponding author</small><button id="motion" type="button">Pause previews</button></div>
+            <article class="pub" id="stylemv">
+              <a class="pub-thumb" href="images/StyleMV.webp" aria-label="Enlarge StyleMV preview" data-caption="Four views of each subject, rendered in changing artistic styles."><picture><source media="(prefers-reduced-motion: no-preference)" srcset="images/StyleMV.webp"><img src="images/StyleMV.jpg" width="488" height="488" alt="Four views of each subject, rendered in changing artistic styles."></picture><span>Four views · changing styles</span></a>
+              <div>
+                <a class="pub-title" href="https://yiboz2001.github.io/StyleMV/">StyleMV: Towards High-Quality Stylized Multi-View Image Generation</a>
+                <div class="pub-authors"><strong>Yibo Zhang</strong><sup>*</sup>, Boyang Sheng<sup>*</sup>, Tianyu Dong, Bingyu Cao, Zhanyin Gao, Ye Wang, Yilin Wang, Tieru Wu, Rui Ma<sup>†</sup></div>
+                <div class="pub-links"><em>AAAI 2027</em> &nbsp; <a href="https://yiboz2001.github.io/StyleMV/">Project</a> &nbsp;/&nbsp; <a href="https://yiboz2001.github.io/StyleMV/assets/StyleMV.pdf">Paper</a> &nbsp;/&nbsp; <a href="https://yiboz2001.github.io/StyleMV/#gallery">Gallery</a> &nbsp;/&nbsp; <a href="https://github.com/yiboz2001/StyleMV">GitHub</a></div>
+                <p><b>TL;DR</b> StyleMV generates four views from a style image and a caption, with an optional photo of the object. The same 3D renders guide both data creation and training, helping preserve shape as the style changes.</p>
+              </div>
+            </article>
+            <article class="pub" id="lynnreal-omni2">
+              <a class="pub-thumb" href="images/LynnReal-Omni2.mp4" aria-label="Enlarge LynnReal-Omni2 preview" data-caption="A 3D layout for a tunnel chase above the corresponding rendered video."><video width="512" height="576" poster="images/LynnReal-Omni2.jpg" preload="none" muted loop playsinline aria-label="A 3D layout for a tunnel chase above the corresponding rendered video."><source src="images/LynnReal-Omni2.mp4" type="video/mp4"></video><span>3D layout → final shot</span></a>
+              <div>
+                <a class="pub-title" href="https://arxiv.org/abs/2612.11071">LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction</a>
+                <div class="pub-authors">Xiaofeng Mao<sup>*</sup>, Peijia Lin<sup>*</sup>, Shaohao Rui<sup>*</sup>, <strong>Yibo Zhang</strong><sup>*</sup>, Ruiyu Yan<sup>*</sup>, Weijie Ma<sup>†</sup></div>
+                <div class="pub-links"><em>arXiv 2026</em> &nbsp; <a href="https://arxiv.org/abs/2612.11071">Paper</a> &nbsp;/&nbsp; <a href="https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni">Code</a> &nbsp;/&nbsp; <a href="https://github.com/LynnReal-AI/LynnReal#demo">Demo</a> &nbsp;/&nbsp; <a href="https://huggingface.co/collections/stdstu123/lynnreal-omni-20">Models</a></div>
+                <p><b>TL;DR</b> A director language model plans shots and calls a video generator to turn rough 3D layouts into 1080p scenes with synchronized sound.</p>
+              </div>
+            </article>
+            <article class="pub" id="lynnreal-omni">
+              <a class="pub-thumb" href="images/LynnReal-Omni.mp4" aria-label="Enlarge LynnReal-Omni preview" data-caption="A sequence of body poses above the corresponding multi-shot runway video."><video width="512" height="576" poster="images/LynnReal-Omni.jpg" preload="none" muted loop playsinline aria-label="A sequence of body poses above the corresponding multi-shot runway video."><source src="images/LynnReal-Omni.mp4" type="video/mp4"></video><span>Pose control → generated video</span></a>
+              <div>
+                <a class="pub-title" href="https://arxiv.org/abs/2609.15863">LynnReal-Omni: Native Multi-Modal Video Generation for Agentic Visual Workflows</a>
+                <div class="pub-authors">Xiaofeng Mao<sup>*</sup>, Peijia Lin<sup>*</sup>, Shaohao Rui<sup>*</sup>, <strong>Yibo Zhang</strong><sup>*</sup>, Haibin Wan, Weijie Ma<sup>†</sup></div>
+                <div class="pub-links"><em>arXiv 2026</em> &nbsp; <a href="https://arxiv.org/abs/2609.15863">Paper</a> &nbsp;/&nbsp; <a href="https://github.com/LynnReal-AI/LynnReal-Omni">Code</a> &nbsp;/&nbsp; <a href="https://www.youtube.com/watch?v=P5Bl2mriEmk">Demo</a></div>
+                <p><b>TL;DR</b> One video model combines motion cues, appearance references and 3D renders. An agent can block out a scene, direct a performance and edit the resulting shots with the same model.</p>
+              </div>
+            </article>
+            <article class="pub" id="biwm">
+              <a class="pub-thumb" href="images/BiWM.mp4" aria-label="Enlarge BiWM preview" data-caption="Keyboard controls steer a camera through a city, autumn woods and an icy landscape."><video width="800" height="450" poster="images/BiWM.jpg" preload="none" muted loop playsinline aria-label="Keyboard controls steer a camera through a city, autumn woods and an icy landscape."><source src="images/BiWM.mp4" type="video/mp4"></video><span>Interactive camera control</span></a>
+              <div>
+                <a class="pub-title" href="https://arxiv.org/abs/2606.10135">BiWM: Advancing Open-Source Interactive Video World Models with Bidirectional Autoregression</a>
+                <div class="pub-authors">Shaohao Rui, Xiaofeng Mao, Zhanyu Zhang, Peijia Lin, Yansong Zhu, <strong>Yibo Zhang</strong>, Haibin Wan, Zhangrui Zhao, Weijie Ma</div>
+                <div class="pub-links"><em>arXiv 2026</em> &nbsp; <a href="https://arxiv.org/abs/2606.10135">Paper</a> &nbsp;/&nbsp; <a href="https://github.com/LynnReal-AI/BiWM">Code</a> &nbsp;/&nbsp; <a href="https://github.com/LynnReal-AI/BiWM#demo">Demo</a> &nbsp;/&nbsp; <a href="https://huggingface.co/datasets/shaohao011/BiWM">Dataset</a></div>
+                <p><b>TL;DR</b> BiWM turns a pretrained video generator into a world you can steer. It generates one chunk at a time while keeping bidirectional attention within each chunk.</p>
+              </div>
+            </article>
+          </section>
+        </td></tr></tbody></table>
+        <dialog id="preview-dialog" aria-label="Publication preview">
+          <button type="button" aria-label="Close preview">×</button>
+          <div></div><p></p>
+        </dialog>
+        <script defer src="previews.js"></script>
+
+<table style="width:100%;border:0px;border-spacing:0px 5px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr bgcolor="#ffffd0">
             <td style="padding:20px;width:25%;vertical-align:middle">
               <div class="ultratex-teaser" id='ultratex_image'>
