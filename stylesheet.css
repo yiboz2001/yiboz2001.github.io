@@ -86,10 +86,6 @@ span.highlight { background-color: #ffffd0; }
 }
 .publication.featured { background:#ffffd0 }
 .pub-copy {
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-  min-height:160px;
   min-width:0;
   line-height:1.18;
 }
@@ -140,5 +136,4 @@ span.highlight { background-color: #ffffd0; }
 @media(max-width:640px) {
   .publication { grid-template-columns:minmax(0,1fr); gap:14px; padding:18px 20px }
   .teaser { margin:0 auto }
-  .pub-copy { min-height:0 }
 }
