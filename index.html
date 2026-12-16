@@ -103,7 +103,7 @@
                 <em>AAAI 2027</em>
                 <div class="paper-links"><a href="https://yiboz2001.github.io/StyleMV/">Project</a> / <a href="https://arxiv.org/abs/2612.21038">Paper</a> / <a href="https://yiboz2001.github.io/StyleMV/#gallery">Gallery</a> / <a href="https://github.com/yiboz2001/StyleMV">GitHub</a></div>
               </div>
-              <p>Multi-view renders provide consistent structure across viewpoints, while multimodal generators bring diverse artistic priors. StyleMV combines them to create stylized training data and reuses the original renders for perceptual supervision.</p>
+              <p>StyleMV combines the structure of 3D renders with the artistic priors of multimodal generative models to build a large-scale stylized multi-view dataset. We reuse the original renders as perceptual supervision to preserve object structure across views.</p>
             </div>
           </article>
           <article class="publication featured" id="ultratex">
@@ -117,7 +117,7 @@
                 <em>SIGGRAPH Asia 2026</em>
                 <div class="paper-links"><a href="https://yiboz2001.github.io/UltraTex/">Project</a> / <a href="https://arxiv.org/abs/2609.23169">Paper</a> / <a href="https://huggingface.co/datasets/YiboZhang2001/G-buffer-TexVerse">Dataset</a> / <a href="https://www.youtube.com/watch?v=9tOsRvGxfN4">Video</a></div>
               </div>
-              <p>Background tokens make multi-view sequences unnecessarily long. Even after removing them, interactions among foreground tokens remain sparse. UltraTex exploits this sparsity with block-sparse attention and uses foreground-aware decoding to preserve fine texture details.</p>
+              <p>UltraTex makes high-resolution 3D texturing efficient by focusing multi-view diffusion on the object. We discard background tokens, exploit sparse attention among foreground tokens, and adapt the decoder to avoid artifacts during foreground-only inference.</p>
             </div>
           </article>
           <article class="publication" id="lynnreal-omni2">
@@ -131,7 +131,7 @@
                 <em>arXiv 2026</em>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2612.11071">Paper</a> / <a href="https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni">Code</a> / <a href="https://github.com/LynnReal-AI/LynnReal#demo">Demo</a> / <a href="https://huggingface.co/collections/stdstu123/lynnreal-omni-20">Models</a></div>
               </div>
-              <p>Long-form video generation requires narrative planning across shots and fine-grained audiovisual synthesis within each shot. Omni-Director turns the story into a storyboard and 3D layouts, then calls diffusion models to generate video and audio.</p>
+              <p>Omni-Director translates a story into shot plans and 3D layouts, then uses feedback from generated footage to guide audiovisual diffusion models. A dedicated refiner repairs structural errors as it turns draft footage into high-definition video.</p>
             </div>
           </article>
           <article class="publication" id="lynnreal-omni">
@@ -145,7 +145,7 @@
                 <em>arXiv 2026</em>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2609.15863">Paper</a> / <a href="https://github.com/LynnReal-AI/LynnReal-Omni">Code</a> / <a href="https://www.youtube.com/watch?v=P5Bl2mriEmk">Demo</a></div>
               </div>
-              <p>Editable 3D scenes and game states give agents precise control over a scene, while video diffusion supplies visual detail. LynnReal-Omni combines these controls with appearance references in a shared diffusion transformer.</p>
+              <p>LynnReal-Omni lets agents combine appearance references, editable 3D renders, and game recordings in a shared video diffusion model. Encoding the type and timing of each input lets the model distinguish appearance cues from motion controls.</p>
             </div>
           </article>
           <article class="publication" id="biwm">
@@ -159,7 +159,7 @@
                 <em>arXiv 2026</em>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2606.10135">Paper</a> / <a href="https://github.com/LynnReal-AI/BiWM">Code</a> / <a href="https://github.com/LynnReal-AI/BiWM#demo">Demo</a> / <a href="https://huggingface.co/datasets/shaohao011/BiWM">Dataset</a></div>
               </div>
-              <p>BiWM generates video autoregressively across chunks while preserving bidirectional attention within each chunk. This lets us turn pretrained video generators into interactive world models with just control fine-tuning and few-step distillation.</p>
+              <p>BiWM turns pretrained video generators into interactive world models through control fine-tuning and few-step distillation. It generates video autoregressively across chunks while retaining full bidirectional attention within each chunk.</p>
             </div>
           </article>
           <article class="publication featured" id="texverse">
@@ -173,7 +173,7 @@
                 <em>arXiv preprint</em>
                 <div class="paper-links"><a href="https://github.com/yiboz2001/TexVerse">Project</a> / <a href="https://arxiv.org/abs/2508.10868">Paper</a> / <a href="https://huggingface.co/datasets/YiboZhang2001/TexVerse">Dataset</a></div>
               </div>
-              <p>Progress in high-resolution 3D geometry has outpaced the availability of detailed textures for training. TexVerse preserves high-resolution texture variants and physically based materials alongside the geometry, enabling end-to-end learning of texture generation.</p>
+              <p>TexVerse is a large-scale dataset of 3D objects with high-resolution textures. We collect all high-resolution variants of each model, including those with physically based materials, and preserve the original rigs and animations in dedicated subsets.</p>
             </div>
           </article>
           <article class="publication" id="omnistyle2">
@@ -187,7 +187,7 @@
                 <em>ECCV 2026</em>
                 <div class="paper-links"><a href="https://wangyephd.github.io/projects/DeStyle/index.html">Project</a> / <a href="https://arxiv.org/abs/2509.05970">Paper</a></div>
               </div>
-              <p>We turn style transfer into a supervised learning problem by reversing the direction of data creation. Removing style from an artwork gives us a pixel-aligned input while the original artwork serves as the training target.</p>
+              <p>We create pixel-aligned training pairs for style transfer by removing style from existing artworks. The destylized image becomes the input, and the original artwork provides the ground truth.</p>
             </div>
           </article>
           <article class="publication" id="decoupledgaussian">
@@ -201,7 +201,7 @@
                 <em>CVPR 2025</em>
                 <div class="paper-links"><a href="https://wangmiaowei.github.io/DecoupledGaussian.github.io/">Project</a> / <a href="https://arxiv.org/abs/2503.05484v1">Paper</a></div>
               </div>
-              <p>Detaching an object for physical simulation requires reconstructing both the object and the surface it touched. DecoupledGaussian uses joint Poisson fields to repair both geometries in 3D so the object can move independently.</p>
+              <p>DecoupledGaussian lets objects captured in real-world videos detach from their supporting surfaces in physics simulations. We use joint Poisson fields to reconstruct both sides of the contact so the objects can move independently.</p>
             </div>
           </article>
           <article class="publication" id="diff3ds">
@@ -215,7 +215,7 @@
                 <em>ICLR 2025</em>
                 <div class="paper-links"><a href="https://yiboz2001.github.io/Diff3DS/">Project</a> / <a href="https://arxiv.org/abs/2405.15305">Paper</a></div>
               </div>
-              <p>Diff3DS makes 3D sketches learnable from 2D image supervision. Differentiable projection and rasterization carry image gradients back to the same set of Bézier curves across viewpoints.</p>
+              <p>Diff3DS generates view-consistent 3D sketches from text or an image. A differentiable, depth-aware rasterizer lets us optimize 3D Bézier curves directly from 2D image gradients while preserving which strokes appear in front.</p>
             </div>
           </article>
           <article class="publication" id="3dscenedreamer">
@@ -229,7 +229,7 @@
                 <em>CVPR 2024</em>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2403.09439">Paper</a></div>
               </div>
-              <p>Repeated warping and inpainting accumulate errors in geometry and appearance. 3D-SceneDreamer refines each local view by combining global features from a shared radiance field with the image prior of a 2D diffusion model.</p>
+              <p>3D-SceneDreamer generates navigable scenes from text. We use a shared 3D radiance field to guide diffusion when refining each new camera view, then use that view to update the field.</p>
             </div>
           </article>
         </section>
