@@ -101,7 +101,7 @@
                 <div class="papertitle">StyleMV: Towards High-Quality Stylized Multi-View Image Generation</div>
                 <div class="authors"><strong>Yibo Zhang</strong><sup>*</sup>, Boyang Sheng<sup>*</sup>, Tianyu Dong, Bingyu Cao, Zhanyin Gao, Ye Wang, Yilin Wang, Tieru Wu, Rui Ma<sup>†</sup></div>
                 <em>AAAI 2027</em>
-                <div class="paper-links"><a href="https://yiboz2001.github.io/StyleMV/">Project</a> / <a href="https://yiboz2001.github.io/StyleMV/assets/StyleMV.pdf">Paper</a> / <a href="https://yiboz2001.github.io/StyleMV/#gallery">Gallery</a> / <a href="https://github.com/yiboz2001/StyleMV">GitHub</a></div>
+                <div class="paper-links"><a href="https://yiboz2001.github.io/StyleMV/">Project</a> / <a href="https://arxiv.org/abs/2612.21038">Paper</a> / <a href="https://yiboz2001.github.io/StyleMV/#gallery">Gallery</a> / <a href="https://github.com/yiboz2001/StyleMV">GitHub</a></div>
               </div>
               <p>A single set of 3D renders can supervise many artistic styles. We use a multimodal image model to stylize four views jointly, creating 303K training pairs. StyleMV learns appearance from the stylized views and cross-view structure from the original renders.</p>
             </div>
@@ -117,7 +117,7 @@
                 <em>SIGGRAPH Asia 2026</em>
                 <div class="paper-links"><a href="https://yiboz2001.github.io/UltraTex/">Project</a> / <a href="https://arxiv.org/abs/2609.23169">Paper</a> / <a href="https://huggingface.co/datasets/YiboZhang2001/G-buffer-TexVerse">Dataset</a> / <a href="https://www.youtube.com/watch?v=9tOsRvGxfN4">Video</a></div>
               </div>
-              <p>UltraTex is an efficient high-resolution multi-view diffusion framework for 3D texturing, combining background token dropping, block-sparse attention, and foreground-aware VAE decoding to preserve fine details while substantially reducing training and inference cost.</p>
+              <p>In our multi-view dataset, objects typically cover just 10–30% of each image. UltraTex skips the background during diffusion and uses sparse attention on the object, making it practical to generate six 2K texture views together.</p>
             </div>
           </article>
           <article class="publication" id="lynnreal-omni2">
@@ -131,7 +131,7 @@
                 <em>arXiv 2026</em>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2612.11071">Paper</a> / <a href="https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni">Code</a> / <a href="https://github.com/LynnReal-AI/LynnReal#demo">Demo</a> / <a href="https://huggingface.co/collections/stdstu123/lynnreal-omni-20">Models</a></div>
               </div>
-              <p>A director language model plans shots and calls a video generator to turn rough 3D layouts into 1080p scenes with synchronized sound.</p>
+              <p>A shot can look convincing on its own and still break continuity at the cut. Omni-Director tracks characters and props across shots, checks each clip against the plan, and calls for retakes only where needed.</p>
             </div>
           </article>
           <article class="publication" id="lynnreal-omni">
@@ -145,7 +145,7 @@
                 <em>arXiv 2026</em>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2609.15863">Paper</a> / <a href="https://github.com/LynnReal-AI/LynnReal-Omni">Code</a> / <a href="https://www.youtube.com/watch?v=P5Bl2mriEmk">Demo</a></div>
               </div>
-              <p>One video model combines motion cues, appearance references and 3D renders. An agent can block out a scene, direct a performance and edit the resulting shots with the same model.</p>
+              <p>An agent can specify exactly when two objects collide by scripting a simple 3D scene. LynnReal-Omni uses the resulting footage to guide motion and separate reference images to control how the objects look.</p>
             </div>
           </article>
           <article class="publication" id="biwm">
@@ -159,7 +159,7 @@
                 <em>arXiv 2026</em>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2606.10135">Paper</a> / <a href="https://github.com/LynnReal-AI/BiWM">Code</a> / <a href="https://github.com/LynnReal-AI/BiWM#demo">Demo</a> / <a href="https://huggingface.co/datasets/shaohao011/BiWM">Dataset</a></div>
               </div>
-              <p>BiWM turns a pretrained video generator into a world you can steer. It generates one chunk at a time while keeping bidirectional attention within each chunk.</p>
+              <p>Small errors in a video model’s memory can send the camera off course. BiWM lets each new chunk of video update the model’s representation of earlier frames, reducing drift during interactive camera control.</p>
             </div>
           </article>
           <article class="publication featured" id="texverse">
@@ -173,7 +173,7 @@
                 <em>arXiv preprint</em>
                 <div class="paper-links"><a href="https://github.com/yiboz2001/TexVerse">Project</a> / <a href="https://arxiv.org/abs/2508.10868">Paper</a> / <a href="https://huggingface.co/datasets/YiboZhang2001/TexVerse">Dataset</a></div>
               </div>
-              <p>We propose TexVerse, a large-scale 3D dataset featuring high-resolution textures. TexVerse collects over 858K unique high-resolution 3D models sourced from Sketchfab, including more than 158K models with physically based rendering (PBR) materials.</p>
+              <p>A 3D model labeled as having 4K textures may ship with only 1K files. TexVerse collects the available high-resolution texture variants for 858K objects, so researchers can compare fine surface details while holding geometry fixed.</p>
             </div>
           </article>
           <article class="publication" id="omnistyle2">
@@ -187,7 +187,7 @@
                 <em>ECCV 2026</em>
                 <div class="paper-links"><a href="https://wangyephd.github.io/projects/DeStyle/index.html">Project</a> / <a href="https://arxiv.org/abs/2509.05970">Paper</a></div>
               </div>
-              <p>We reframe artistic style transfer through destylization, a process that removes stylistic elements from artworks to recover clean, style-free content. By constructing the large-scale DST-100K dataset with this approach, we enable a simple feed-forward model that consistently surpasses state-of-the-art methods.</p>
+              <p>We build training pairs for style transfer backwards. Starting from a finished artwork, we remove its style to create the input. The original artwork remains the target, so the model learns directly from the artist’s brushwork.</p>
             </div>
           </article>
           <article class="publication" id="decoupledgaussian">
@@ -201,7 +201,7 @@
                 <em>CVPR 2025</em>
                 <div class="paper-links"><a href="https://wangmiaowei.github.io/DecoupledGaussian.github.io/">Project</a> / <a href="https://arxiv.org/abs/2503.05484v1">Paper</a></div>
               </div>
-              <p>We propose DecoupledGaussian that separates static objects from their contacted surfaces in in-the-wild videos, enabling realistic object-scene interactive simulations.</p>
+              <p>Lifting a statue off its pedestal reveals two surfaces the camera never saw. DecoupledGaussian uses a joint Poisson field to reconstruct both sides of the contact, so the statue can move freely in a physics simulation.</p>
             </div>
           </article>
           <article class="publication" id="diff3ds">
@@ -215,7 +215,7 @@
                 <em>ICLR 2025</em>
                 <div class="paper-links"><a href="https://yiboz2001.github.io/Diff3DS/">Project</a> / <a href="https://arxiv.org/abs/2405.15305">Paper</a></div>
               </div>
-              <p>We propose Diff3DS, a novel differentiable rendering framework for generating view-consistent 3D sketch. Diff3DS enables end-to-end optimization of 3D sketches via gradients in the 2D image domain, supporting novel tasks like text-to-3D sketch and image-to-3D sketch.</p>
+              <p>When two strokes cross, the one in front can change as the camera moves. Diff3DS renders 3D Bézier curves in depth order and uses feedback from a 2D diffusion model to refine the same curves across viewpoints.</p>
             </div>
           </article>
           <article class="publication" id="3dscenedreamer">
@@ -229,7 +229,7 @@
                 <em>CVPR 2024</em>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2403.09439">Paper</a></div>
               </div>
-              <p>We propose 3D-SceneDreamer that provides a unified solution for text-driven 3D consistent indoor and outdoor scene generation.</p>
+              <p>Training a 3D scene on its own blurry renders compounds errors as the camera moves. 3D-SceneDreamer uses features from the whole scene to guide diffusion as it sharpens each new view before updating the 3D model.</p>
             </div>
           </article>
         </section>
