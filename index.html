@@ -103,7 +103,7 @@
                 <em>AAAI 2027</em>
                 <div class="paper-links"><a href="https://yiboz2001.github.io/StyleMV/">Project</a> / <a href="https://arxiv.org/abs/2612.21038">Paper</a> / <a href="https://yiboz2001.github.io/StyleMV/#gallery">Gallery</a> / <a href="https://github.com/yiboz2001/StyleMV">GitHub</a></div>
               </div>
-              <p>A single set of 3D renders can supervise many artistic styles. We use a multimodal image model to stylize four views jointly, creating 303K training pairs. StyleMV learns appearance from the stylized views and cross-view structure from the original renders.</p>
+              <p>Multi-view renders provide consistent structure across viewpoints, while multimodal generators bring diverse artistic priors. StyleMV combines them to create stylized training data and reuses the original renders for perceptual supervision.</p>
             </div>
           </article>
           <article class="publication featured" id="ultratex">
@@ -117,7 +117,7 @@
                 <em>SIGGRAPH Asia 2026</em>
                 <div class="paper-links"><a href="https://yiboz2001.github.io/UltraTex/">Project</a> / <a href="https://arxiv.org/abs/2609.23169">Paper</a> / <a href="https://huggingface.co/datasets/YiboZhang2001/G-buffer-TexVerse">Dataset</a> / <a href="https://www.youtube.com/watch?v=9tOsRvGxfN4">Video</a></div>
               </div>
-              <p>Background tokens inflate multi-view sequences, and even foreground tokens interact sparsely. UltraTex drops background tokens and applies block-sparse attention to the foreground, speeding up end-to-end 2K inference by 22.3–74.6× on typical samples in our dataset.</p>
+              <p>Background tokens make multi-view sequences unnecessarily long. Even after removing them, interactions among foreground tokens remain sparse. UltraTex exploits this sparsity with block-sparse attention and uses foreground-aware decoding to preserve fine texture details.</p>
             </div>
           </article>
           <article class="publication" id="lynnreal-omni2">
@@ -131,7 +131,7 @@
                 <em>arXiv 2026</em>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2612.11071">Paper</a> / <a href="https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni">Code</a> / <a href="https://github.com/LynnReal-AI/LynnReal#demo">Demo</a> / <a href="https://huggingface.co/collections/stdstu123/lynnreal-omni-20">Models</a></div>
               </div>
-              <p>Producing a film requires planning across shots and synthesizing visual and acoustic details within each shot. LynnReal-Omni 2.0 pairs a director LLM that storyboards scenes and builds 3D layouts with diffusion models that render synchronized video and audio.</p>
+              <p>Long-form video generation requires narrative planning across shots and fine-grained audiovisual synthesis within each shot. Omni-Director turns the story into a storyboard and 3D layouts, then calls diffusion models to generate video and audio.</p>
             </div>
           </article>
           <article class="publication" id="lynnreal-omni">
@@ -145,7 +145,7 @@
                 <em>arXiv 2026</em>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2609.15863">Paper</a> / <a href="https://github.com/LynnReal-AI/LynnReal-Omni">Code</a> / <a href="https://www.youtube.com/watch?v=P5Bl2mriEmk">Demo</a></div>
               </div>
-              <p>An agent can control a scene through editable 3D renders or game states, while video diffusion supplies visual detail. LynnReal-Omni combines these controls with appearance references in one diffusion transformer to keep subjects consistent over time.</p>
+              <p>Editable 3D scenes and game states give agents precise control over a scene, while video diffusion supplies visual detail. LynnReal-Omni combines these controls with appearance references in a shared diffusion transformer.</p>
             </div>
           </article>
           <article class="publication" id="biwm">
@@ -173,7 +173,7 @@
                 <em>arXiv preprint</em>
                 <div class="paper-links"><a href="https://github.com/yiboz2001/TexVerse">Project</a> / <a href="https://arxiv.org/abs/2508.10868">Paper</a> / <a href="https://huggingface.co/datasets/YiboZhang2001/TexVerse">Dataset</a></div>
               </div>
-              <p>Large 3D datasets have enabled high-resolution geometry generation, yet training data for equally detailed textures remains scarce. TexVerse collects 1.6 million high-resolution variants of over 858K objects, including more than 158K with physically based materials.</p>
+              <p>Progress in high-resolution 3D geometry has outpaced the availability of detailed textures for training. TexVerse preserves high-resolution texture variants and physically based materials alongside the geometry, enabling end-to-end learning of texture generation.</p>
             </div>
           </article>
           <article class="publication" id="omnistyle2">
@@ -187,7 +187,7 @@
                 <em>ECCV 2026</em>
                 <div class="paper-links"><a href="https://wangyephd.github.io/projects/DeStyle/index.html">Project</a> / <a href="https://arxiv.org/abs/2509.05970">Paper</a></div>
               </div>
-              <p>Removing style from an artwork creates a natural-looking input that aligns pixel by pixel with the original. This reversal turns the artwork itself into the training target and scales supervised style transfer to 350K examples.</p>
+              <p>We turn style transfer into a supervised learning problem by reversing the direction of data creation. Removing style from an artwork gives us a pixel-aligned input while the original artwork serves as the training target.</p>
             </div>
           </article>
           <article class="publication" id="decoupledgaussian">
@@ -201,7 +201,7 @@
                 <em>CVPR 2025</em>
                 <div class="paper-links"><a href="https://wangmiaowei.github.io/DecoupledGaussian.github.io/">Project</a> / <a href="https://arxiv.org/abs/2503.05484v1">Paper</a></div>
               </div>
-              <p>Separating a static object from its surroundings leaves gaps on both sides of the contact. DecoupledGaussian uses joint Poisson fields to complete the geometry of the object and its supporting surface, enabling independent motion and collisions.</p>
+              <p>Detaching an object for physical simulation requires reconstructing both the object and the surface it touched. DecoupledGaussian uses joint Poisson fields to repair both geometries in 3D so the object can move independently.</p>
             </div>
           </article>
           <article class="publication" id="diff3ds">
@@ -215,7 +215,7 @@
                 <em>ICLR 2025</em>
                 <div class="paper-links"><a href="https://yiboz2001.github.io/Diff3DS/">Project</a> / <a href="https://arxiv.org/abs/2405.15305">Paper</a></div>
               </div>
-              <p>A 2D image loss can directly optimize a 3D sketch. Diff3DS backpropagates through rasterization and perspective projection to update a shared set of 3D Bézier curves, keeping the sketch consistent across viewpoints.</p>
+              <p>Diff3DS makes 3D sketches learnable from 2D image supervision. Differentiable projection and rasterization carry image gradients back to the same set of Bézier curves across viewpoints.</p>
             </div>
           </article>
           <article class="publication" id="3dscenedreamer">
@@ -229,7 +229,7 @@
                 <em>CVPR 2024</em>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2403.09439">Paper</a></div>
               </div>
-              <p>Repeatedly warping and inpainting images compounds errors in scene geometry and appearance. 3D-SceneDreamer grounds each new view in a shared 3D representation and uses a 2D diffusion prior to refine its visual details.</p>
+              <p>Repeated warping and inpainting accumulate errors in geometry and appearance. 3D-SceneDreamer refines each local view by combining global features from a shared radiance field with the image prior of a 2D diffusion model.</p>
             </div>
           </article>
         </section>
